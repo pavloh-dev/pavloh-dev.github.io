@@ -28,7 +28,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Assemble static site
-        shell: powershell
+        shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path _site/certs | Out-Null
           Copy-Item index.html, styles.css, script.js _site/
