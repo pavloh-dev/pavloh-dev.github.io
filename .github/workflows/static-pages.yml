@@ -19,7 +19,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -28,11 +28,12 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Assemble static site
+        shell: powershell
         run: |
-          mkdir -p _site/certs
-          cp index.html styles.css script.js _site/
-          cp certs/* _site/certs/
-          touch _site/.nojekyll
+          New-Item -ItemType Directory -Force -Path _site/certs | Out-Null
+          Copy-Item index.html, styles.css, script.js _site/
+          Copy-Item certs/* _site/certs/
+          New-Item -ItemType File -Force -Path _site/.nojekyll | Out-Null
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
