@@ -38,7 +38,7 @@
     var m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
     var s = String(totalSec % 60).padStart(2, "0");
     el.innerHTML = "$ uptime --career → " + years + "y " + remDays + "d " + h + ":" + m + ":" + s +
-      '<span class="cursor">▌</span>';
+      '<span class="cursor">|</span>';
   }
   render();
   if (!reduceMotion) setInterval(render, 1000);
@@ -108,4 +108,36 @@
       }
     });
   });
+})();
+
+(function () {
+  var cards = document.querySelectorAll(".disclose");
+  if (!cards.length) return;
+
+  Array.prototype.forEach.call(cards, function (card) {
+    var more = card.querySelector(".more");
+    var openBtn = card.querySelector(".more-open");
+    var closeBtn = card.querySelector(".more-close");
+    if (!more || !openBtn || !closeBtn) return;
+
+    function setOpen(open) {
+      more.hidden = !open;
+      openBtn.hidden = open;
+      closeBtn.hidden = !open;
+      openBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      closeBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    openBtn.addEventListener("click", function () { setOpen(true); });
+    closeBtn.addEventListener("click", function () {
+      setOpen(false);
+      openBtn.focus();
+    });
+  });
+})();
+
+(function () {
+  var year = document.getElementById("footer-year");
+  if (!year) return;
+  year.textContent = String(new Date().getFullYear());
 })();

@@ -19,7 +19,7 @@
     document.documentElement.dataset.theme = theme;
   })();
 </script>
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
 <a class="skip" href="#certs">Skip to certifications</a>
@@ -63,16 +63,21 @@
       <span>AI/ML</span>
     </div>
     <p class="summary">
-      Software engineer and cloud architect from Kyiv, with more than 10 years in IT.
-      I work on ML and AI in production — LLM apps, RAG, agents — and the infrastructure
-      that keeps those systems stable.
+      Software engineer and cloud architect from Kyiv, with more than 10 years in IT.<br>
+      I help companies take an AI-first approach — LLM apps, RAG, and agents in production — on cloud systems built to carry real load, latency, and cost.
     </p>
     <div class="contacts">
       <button class="primary copy-email" type="button" data-email="pawel.garkusha@gmail.com" title="pawel.garkusha@gmail.com">
         <span class="copy-label">✉ Copy email</span>
       </button>
-      <a href="https://www.linkedin.com/in/pavlo-harkusha-160924158/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://t.me/pavloharkusha" target="_blank" rel="noopener">@pavloharkusha</a>
+      <a href="https://www.linkedin.com/in/pavlo-harkusha-160924158/" target="_blank" rel="noopener">
+        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.23 0z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://t.me/pavloharkusha" target="_blank" rel="noopener">
+        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.94 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.06zm4.96 7.22c.1 0 .32.03.47.14a.5.5 0 0 1 .17.33c.02.09.04.3.02.47-.18 1.9-.96 6.5-1.36 8.63-.17.9-.5 1.2-.82 1.23-.7.06-1.23-.46-1.9-.9-1.06-.7-1.65-1.13-2.68-1.8-1.18-.78-.42-1.21.26-1.91.18-.18 3.25-2.98 3.3-3.23.01-.03.02-.15-.05-.21s-.17-.04-.25-.02c-.11.02-1.79 1.14-5.06 3.34-.48.33-.91.5-1.3.49-.43-.01-1.25-.24-1.87-.44-.75-.25-1.35-.38-1.3-.79.03-.22.33-.44.9-.66 3.5-1.53 5.83-2.53 7-3.02 3.33-1.38 4.02-1.62 4.47-1.63z"/></svg>
+        @pavloharkusha
+      </a>
     </div>
 
     <div class="stack-strip" id="stack">
@@ -107,14 +112,14 @@
           <div class="label">In IT since</div>
         </div>
       </div>
-      <div class="status-foot" id="uptime">$ uptime --career<span class="cursor">▌</span></div>
+      <div class="status-foot" id="uptime">$ uptime --career<span class="cursor">|</span></div>
     </div>
   </section>
 
   <section id="certs">
     <div class="section-head">
       <h2>Certifications</h2>
-      <span class="section-tag">$ ls ./certifications</span>
+      <span class="section-tag"><span>$ ls ./certifications</span></span>
     </div>
     <div class="cert-grid">
       <a class="cert" href="https://www.credly.com/badges/39e8bdb7-b1f5-4f5d-8d68-9e251d7d1c0e/public_url" target="_blank" rel="noopener">
@@ -160,94 +165,250 @@
   <section id="experience">
     <div class="section-head">
       <h2>Experience</h2>
-      <span class="section-tag">$ git log --oneline</span>
+      <span class="section-tag"><span>$ git log --oneline</span></span>
     </div>
 
-    <div class="job">
+    <div class="job disclose">
       <div class="job-head">
         <span class="job-title">Cloud Solution Architect</span>
         <span class="job-tag">current</span>
       </div>
       <div class="job-meta">Olgic · 2025 — Present</div>
-      <ul>
-        <li>Design the Azure architecture and work with the team on an AI assistant and an HR platform for military registration.</li>
-        <li>The platform later grew into the Olgic product.</li>
-      </ul>
+      <p class="job-summary">AI assistant and OCR for military registration. The internal platform later grew into the Olgic product.</p>
+      <div class="more" id="job-olgic" hidden>
+        <ul>
+          <li>The AI assistant answers military-registration questions from a regulatory knowledge base, so a specialist does not search the rules by hand.</li>
+          <li>Retrieval uses hybrid search and re-ranking, so the answer is tied to the relevant rule instead of a generic reply.</li>
+          <li>The knowledge base is reindexed as regulations change, so answers follow the current text.</li>
+          <li>Answer quality is checked against a quality matrix before the reply is treated as useful.</li>
+          <li>OCR reads scanned documents into employee records, which cuts retyping of military and HR papers.</li>
+          <li>Recognized names and positions are declined in Ukrainian before they are placed into generated documents.</li>
+          <li>A second assistant explains the screen and the next step, so work does not stop on a product question.</li>
+          <li>AI answers stay advisory. The responsible specialist still reviews the reply and the document.</li>
+          <li>LLM calls are traced, so a wrong or slow answer can be found and corrected.</li>
+          <li>The same assistant and document flow started as an internal system and became the Olgic product.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-olgic">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-olgic" hidden>Collapse</button>
+      </div>
     </div>
 
-    <div class="job">
+    <div class="job disclose">
       <div class="job-head">
         <span class="job-title">Senior Software Engineer</span>
         <span class="job-tag">current</span>
       </div>
       <div class="job-meta">Self-employed · 2023 — Present</div>
-      <ul>
-        <li>Production inference, fraud detection, and AI assistants for product startups.</li>
-      </ul>
+      <p class="job-summary">Production inference, fraud detection, and AI assistants for product startups.</p>
+      <div class="more" id="job-self" hidden>
+        <ul>
+          <li>Real-time and fraud models serve live product decisions, with a staged rollout and A/B tests before a wider release.</li>
+          <li>Training time fell by about 20% after the embedding merge pipeline was redesigned.</li>
+          <li>Pipeline runs became about 25% shorter after a latency investigation and follow-up checks.</li>
+          <li>A latency proposal for the real-time model used a YOLOv8 approach, aimed at faster answers for the product.</li>
+          <li>Internal assistants search documents with keyword and vector retrieval, then re-rank the hits.</li>
+          <li>Tool-calling agents and MCP servers let those assistants use internal APIs and document stores.</li>
+          <li>A knowledge graph links related records, so an assistant can follow a question beyond one document.</li>
+          <li>Model and service monitoring flags degradation before a quality drop becomes a product incident.</li>
+          <li>A service for personalized mobile notifications reached the product.</li>
+          <li>Workshops on RAG and agentic AI, plus onboarding notes, helped new engineers use the same assistants.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-self">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-self" hidden>Collapse</button>
+      </div>
     </div>
 
-    <div class="job past">
+    <div class="job past disclose">
       <div class="job-head">
         <span class="job-title">Lead Software Engineer</span>
         <span class="job-tag">v2024</span>
       </div>
       <div class="job-meta">EPAM Systems · 2024 — 2025</div>
-      <ul>
-        <li>Led the ML and AI part of an auditing platform built on LLM and RAG.</li>
-      </ul>
+      <p class="job-summary">Led the ML and AI part of an auditing platform built on LLM and RAG.</p>
+      <div class="more" id="job-lead" hidden>
+        <ul>
+          <li>The platform collects evidence and maps it to control frameworks such as SOC 2 and ISO 27001, so auditors start from a structured review.</li>
+          <li>LLM workflows summarize evidence and draft findings as structured output that can be checked.</li>
+          <li>RAG searches policies, control frameworks, and past audit reports, with citations back to the source evidence.</li>
+          <li>Classifiers sort unstructured evidence and flag missing or non-compliant items.</li>
+          <li>First drafts and automatic classification took a large part of the manual review off auditors during audit preparation.</li>
+          <li>Every generated finding links back to its evidence and the control it supports.</li>
+          <li>Releases are checked on auditor-reviewed sets, with regression tests and versioned prompts.</li>
+          <li>Personal data is redacted, and a person reviews every AI-generated finding.</li>
+          <li>The ML and AI work was led through architecture decisions, reviews, estimates, and mentoring.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-lead">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-lead" hidden>Collapse</button>
+      </div>
     </div>
 
-    <div class="job past">
+    <div class="job past disclose">
       <div class="job-head">
         <span class="job-title">Senior Software Engineer</span>
         <span class="job-tag">v2023</span>
       </div>
       <div class="job-meta">EPAM Systems · 2023 — 2024</div>
-      <ul>
-        <li>ML and MLOps for learning analytics: models, training pipelines, and delivery to production.</li>
-      </ul>
+      <p class="job-summary">ML and MLOps for learning analytics: models, training pipelines, and delivery to production.</p>
+      <div class="more" id="job-senior" hidden>
+        <ul>
+          <li>Learner-success models flag at-risk learners and predict course completion from activity, grades, and engagement.</li>
+          <li>NLP models tag course content with topics and learning outcomes, and support semantic search and recommendations.</li>
+          <li>Instructors get an explanation of why a learner was flagged, so the score can be acted on.</li>
+          <li>Bias is checked across learner groups before a model is treated as ready.</li>
+          <li>Each institution stays isolated, and FERPA and GDPR constraints stay in the design.</li>
+          <li>Training, evaluation, and deployment became reusable pipeline templates, so a new model reached production faster.</li>
+          <li>Data drift and prediction quality are monitored after release.</li>
+          <li>A model registry and CI/CD keep the production model tied to the version that was evaluated.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-senior">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-senior" hidden>Collapse</button>
+      </div>
     </div>
 
-    <div class="job past">
+    <div class="job past disclose">
       <div class="job-head">
         <span class="job-title">Software Engineer</span>
         <span class="job-tag">v2021</span>
       </div>
       <div class="job-meta">EPAM Systems · 2021 — 2022</div>
-      <ul>
-        <li>Backend and data engineering: APIs, event pipelines, and curated data for client platforms.</li>
-      </ul>
+      <p class="job-summary">Backend and data engineering: APIs, event pipelines, and curated data for client platforms.</p>
+      <div class="more" id="job-swe" hidden>
+        <ul>
+          <li>Live match data, content feeds, and user preferences stayed available through APIs during peak traffic.</li>
+          <li>Third-party sports feeds were combined into one match model for the product.</li>
+          <li>Match events and app clickstream became curated datasets for analytics and personalization.</li>
+          <li>High-read endpoints were cached and scaled for match-day load.</li>
+          <li>Consent filtering and user-data deletion supported GDPR requests.</li>
+          <li>Sales, inventory, and demand-planning data from SAP, Salesforce, and partner files landed in curated marts.</li>
+          <li>Internal apps read that curated data through services, instead of pulling raw source systems.</li>
+          <li>Regulated medical-device data stayed under governance while it moved into those marts.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-swe">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-swe" hidden>Collapse</button>
+      </div>
     </div>
 
-    <div class="job past">
+    <div class="job past disclose">
       <div class="job-head">
         <span class="job-title">Python and web engineering</span>
+        <span class="job-tag">v2020</span>
+      </div>
+      <div class="job-meta">GlobalLogic, FDNA, LITSLINK · 2020 — 2021</div>
+      <p class="job-summary">Python backends, data pipelines, and a first production ML project.</p>
+      <div class="more" id="job-early" hidden>
+        <ul>
+          <li>Contracts added billing, queues, search, and mobile notifications for e-commerce, insurance, and investment products.</li>
+          <li>Several of those products were started from scratch, often as the only backend developer.</li>
+          <li>REST APIs carried the business rules for those products, with some PHP work where the client stack required it.</li>
+          <li>Data pipelines supported analysis of customer preferences and forecasts of seasonal sales.</li>
+          <li>A recurring ETL stall that blocked the pipeline for about 12 hours was fixed, so the forecast jobs could finish.</li>
+          <li>Experiment tracking made model runs comparable instead of leaving results in ad hoc notes.</li>
+          <li>Precision-medicine work was the first production ML project: datasets for the models and checks when an experiment degraded.</li>
+          <li>A graph of phenotype, gene, and case links supported that medical search work.</li>
+          <li>CSV and spreadsheet import, payments, and notifications covered the product side of the same system.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-early">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-early" hidden>Collapse</button>
+      </div>
+    </div>
+
+    <div class="job past disclose">
+      <div class="job-head">
+        <span class="job-title">Full-stack Developer</span>
         <span class="job-tag">v2015</span>
       </div>
-      <div class="job-meta">GlobalLogic, FDNA, LITSLINK, freelance · 2015 — 2021</div>
-      <ul>
-        <li>Started with PHP and freelance sites, then Python backends, data pipelines, and a first production ML project.</li>
-      </ul>
+      <div class="job-meta">Freelance · 2015 — 2018</div>
+      <p class="job-summary">Client sites and shop backends, starting in PHP and moving to Python in 2018.</p>
+      <div class="more" id="job-freelance" hidden>
+        <ul>
+          <li>Built 20+ websites from scratch for direct clients, mostly on WordPress, OpenCart, and Magento.</li>
+          <li>REST backends supported the mobile apps those clients shipped.</li>
+          <li>Worked as an outsourced developer for an insurance company, on the features that company needed.</li>
+          <li>From 2016 to 2018, e-commerce work with MWDN covered WooCommerce and Magento shops.</li>
+          <li>Custom WordPress plugins added the shop behavior those stores needed beyond the default theme.</li>
+          <li>Payment integrations let the shops take orders without rebuilding checkout from scratch.</li>
+          <li>SEO and performance work improved how the shops were found and how fast they loaded.</li>
+          <li>Ongoing client work covered new features, urgent fixes, and support for sites already in use.</li>
+          <li>Third-party integrations, proofs of concept, and SPA mockups gave a client a smaller first step when a full build was not yet needed.</li>
+          <li>In 2018 the freelance work moved from PHP to Python.</li>
+        </ul>
+      </div>
+      <div class="more-actions">
+        <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="job-freelance">Read more</button>
+        <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="job-freelance" hidden>Collapse</button>
+      </div>
     </div>
   </section>
 
   <section id="projects">
     <div class="section-head">
       <h2>Projects</h2>
-      <span class="section-tag">$ ls ./projects</span>
+      <span class="section-tag"><span>$ ls ./projects</span></span>
     </div>
     <div class="proj-grid">
-      <div class="proj">
+      <article class="proj disclose">
         <div class="proj-name">olgic</div>
-        <div class="proj-desc">HR platform for military registration, with document workflows and an AI assistant. The public product grew out of the internal system.</div>
-      </div>
+        <div class="proj-desc">AI platform for military registration. OCR reads documents into the workflow, and assistants answer specialist questions and explain the next step. The public product grew out of the internal system.</div>
+        <div class="more" id="proj-olgic" hidden>
+          <ul>
+            <li>OCR reads scanned military and HR documents, so employee records can start from the paper instead of being retyped.</li>
+            <li>Recognized names and positions are declined in Ukrainian before they are written into generated documents.</li>
+            <li>The AI assistant answers military-registration questions from a maintained knowledge base of the rules.</li>
+            <li>Hybrid search and re-ranking pull the relevant regulation, so the reply stays tied to the source text.</li>
+            <li>The knowledge base is reindexed when regulations change, so answers follow the current rules.</li>
+            <li>Answers are checked against a quality matrix before they are treated as useful to the specialist.</li>
+            <li>A platform assistant explains the screen and the next step, so a product question does not block the military-registration work.</li>
+            <li>LLM calls are traced, so a wrong or slow answer can be investigated.</li>
+            <li>AI output stays advisory. The specialist reviews the answer and the document before it is used.</li>
+            <li>The same OCR and assistant flow started inside the company and became the Olgic product.</li>
+          </ul>
+        </div>
+        <div class="more-actions">
+          <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="proj-olgic">Read more</button>
+          <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="proj-olgic" hidden>Collapse</button>
+        </div>
+      </article>
+      <article class="proj disclose">
+        <div class="proj-name">compy</div>
+        <div class="proj-desc">AI-powered assistant for IoT devices. A person asks in plain language, and compy checks device state, sends the requested action, and reports what the device actually did.</div>
+        <div class="more" id="proj-compy" hidden>
+          <ul>
+            <li>Device status can be asked in plain language, without opening a separate app for each device.</li>
+            <li>A request becomes a device action: check a reading, change a setting, or start a routine.</li>
+            <li>The reply uses the state the device reports back, so the answer matches the device and not only the request.</li>
+            <li>Alerts from connected devices are summarized in one place, so a fault is visible without watching every dashboard.</li>
+            <li>One request can cover several devices, such as sensors, lights, or climate, when they belong to the same routine.</li>
+            <li>An action that changes a device can be confirmed before it is sent, so a mistaken command is not applied blindly.</li>
+            <li>The assistant says which device answered and what changed, so the result can be checked.</li>
+            <li>A new device joins the same conversation, instead of requiring a new interface for each one.</li>
+            <li>The practical gain is less manual checking: status, commands, and alerts stay with the assistant.</li>
+            <li>The AI is tied to the devices themselves, so it is useful for operating them, not only for chat.</li>
+          </ul>
+        </div>
+        <div class="more-actions">
+          <button class="more-toggle more-open" type="button" aria-expanded="false" aria-controls="proj-compy">Read more</button>
+          <button class="more-toggle more-close" type="button" aria-expanded="false" aria-controls="proj-compy" hidden>Collapse</button>
+        </div>
+      </article>
     </div>
   </section>
 
   <section id="mentoring">
     <div class="section-head">
       <h2>Mentoring</h2>
-      <span class="section-tag">$ man ./mentoring</span>
+      <span class="section-tag"><span>$ man ./mentoring</span></span>
     </div>
     <div class="mentor">
       <p class="mentor-text">
@@ -269,7 +430,7 @@
   <section>
     <div class="section-head">
       <h2>Education</h2>
-      <span class="section-tag">$ cat ./education</span>
+      <span class="section-tag"><span>$ cat ./education</span></span>
     </div>
     <div class="edu">
       <div class="job-title" style="font-family: var(--mono); color: var(--text);">Master’s degree, Automation Engineering</div>
@@ -281,11 +442,10 @@
 
 <footer>
   <div class="wrap" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; width:100%;">
-    <span>© 2026 Pavlo Harkusha · Kyiv</span>
-    <span><button class="footer-copy copy-email" type="button" data-email="pawel.garkusha@gmail.com"><span class="copy-label">pawel.garkusha@gmail.com</span></button></span>
+    <span>© <span id="footer-year">2026</span> Pavlo Harkusha · with <span class="footer-love" aria-label="love">♥</span> from <svg class="ua-flag" viewBox="0 0 3 2" role="img" aria-label="Ukraine"><rect width="3" height="1" fill="#0057B7"/><rect y="1" width="3" height="1" fill="#FFD700"/></svg></span>
   </div>
 </footer>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=8"></script>
 </body>
 </html>
